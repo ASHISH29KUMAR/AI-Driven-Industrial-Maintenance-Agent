@@ -175,4 +175,4 @@ The main goal is to develop an intelligent industrial maintenance platform that 
 
 It aims to help users understand machine conditions, access maintenance guidance, and make better-informed maintenance decisions.
 
-# AI-Driven-Industrial-Maintenance-Agent
+
